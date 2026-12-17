@@ -1,6 +1,6 @@
 ## Team Alpha
 	Eisha Attaria 
-	Mustafa
+	Rizvi
 	Tanzir
 	Sohail
 
