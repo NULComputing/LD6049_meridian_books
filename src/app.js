@@ -3,6 +3,7 @@ const express = require('express');
 const books = require('../data/books.json');
 const basket = require('./basket');
 const config = require('./config');
+const { version } = require('../package.json');
 
 const app = express();
 app.use(express.json());
@@ -36,6 +37,11 @@ app.post('/api/basket/total', (req, res) => {
 
 app.get('/api/info', (req, res) => {
   res.json({ shop: config.shopName, books: books.length });
+});
+
+
+app.get('/health', (req, res) => {
+  res.json({ status: 'ok', version });
 });
 
 module.exports = app;
